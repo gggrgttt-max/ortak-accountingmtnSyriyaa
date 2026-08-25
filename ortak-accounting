@@ -1,0 +1,49 @@
+ortak-accounting/
+├── .gitignore                          # ملف تجاهل Git
+├── .env.example                        # نموذج متغيرات البيئة
+├── README.md                           # التوثيق بالعربية
+├── package.json                        # تبعيات المشروع
+├── vite.config.ts                      # إعدادات Vite
+├── tsconfig.json / tsconfig.app.json / tsconfig.node.json  # TypeScript
+├── tailwind.config.js                  # إعدادات Tailwind
+├── postcss.config.js                   # إعدادات PostCSS
+├── capacitor.config.ts                 # إعدادات Capacitor
+├── index.html                          # الصفحة الرئيسية
+├── build-apk.sh                        # سكربت بناء APK
+├── public/
+│   ├── icon-192x192.png                # أيقونة التطبيق
+│   ├── icon-512x512.png                # أيقونة كبيرة
+│   ├── manifest.json                   # ملف PWA
+│   └── sw.js                           # Service Worker
+└── src/
+    ├── main.tsx                        # نقطة الدخول
+    ├── App.tsx                         # المكون الرئيسي
+    ├── index.css                       # الأنماط العامة
+    ├── vite-env.d.ts                   # أنواع TypeScript
+    ├── lib/supabase.ts                 # اتصال Supabase
+    ├── types/accounting.ts             # تعريفات الأنواع
+    ├── store/
+    │   ├── useAccountingStore.ts       # حالة المحاسبة
+    │   ├── useAuthStore.ts             # حالة المصادقة
+    │   └── useLanguageStore.ts         # حالة اللغة
+    ├── utils/
+    │   ├── translations.ts             # الترجمات (ar/en/tr)
+    │   ├── format.ts                   # دوال التنسيق
+    │   ├── pdfExport.ts                # تصدير PDF/CSV
+    │   ├── deviceFingerprint.ts        # بصمة الجهاز
+    │   └── mobileFeatures.ts           # مميزات الجوال
+    └── components/
+        ├── ui/
+        │   ├── LanguageSwitcher.tsx     # مبديل اللغة
+        │   └── ConfirmDialog.tsx        # نافذة التأكيد
+        └── accounting/
+            ├── Dashboard.tsx           # لوحة التحكم
+            ├── TransactionForm.tsx     # نموذج العمليات
+            ├── DailyWageForm.tsx       # نموذج اليوميات
+            ├── PaymentForm.tsx         # نموذج الدفعات
+            ├── DailyActivityForm.tsx   # نموذج النشاطات
+            ├── TreatmentForm.tsx       # نموذج العلاجات
+            ├── HistoryLog.tsx          # سجل العمليات
+            ├── AdminPanel.tsx          # لوحة الإدارة
+            ├── AuthScreen.tsx          # شاشة الدخول
+            └── AIAssistant.tsx
